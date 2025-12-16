@@ -1,0 +1,68 @@
+import type { Transaction } from './types';
+
+export const mockTransactions: Transaction[] = [
+  {
+    id: 'txn_001',
+    date: new Date(Date.now() - 1 * 24 * 60 * 60 * 1000).toISOString(),
+    type: 'income',
+    category: 'Penjualan Produk',
+    amount: 150000,
+    description: 'Penjualan 5 porsi Nasi Goreng',
+  },
+  {
+    id: 'txn_002',
+    date: new Date(Date.now() - 2 * 24 * 60 * 60 * 1000).toISOString(),
+    type: 'expense',
+    category: 'Bahan Baku',
+    amount: 75000,
+    description: 'Beli beras dan telur',
+  },
+  {
+    id: 'txn_003',
+    date: new Date(Date.now() - 2 * 24 * 60 * 60 * 1000).toISOString(),
+    type: 'income',
+    category: 'Penjualan Produk',
+    amount: 25000,
+    description: 'Penjualan 2 Es Teh',
+  },
+  {
+    id: 'txn_004',
+    date: new Date(Date.now() - 3 * 24 * 60 * 60 * 1000).toISOString(),
+    type: 'expense',
+    category: 'Transportasi',
+    amount: 20000,
+    description: 'Ongkos ke pasar',
+  },
+  {
+    id: 'txn_005',
+    date: new Date(Date.now() - 4 * 24 * 60 * 60 * 1000).toISOString(),
+    type: 'income',
+    category: 'Jasa',
+    amount: 500000,
+    description: 'Pesanan katering acara',
+  },
+  {
+    id: 'txn_006',
+    date: new Date('2024-04-15').toISOString(),
+    type: 'expense',
+    category: 'Listrik',
+    amount: 250000,
+    description: 'Bayar tagihan listrik bulanan',
+  },
+  {
+    id: 'txn_007',
+    date: new Date('2024-04-20').toISOString(),
+    type: 'income',
+    category: 'Penjualan Produk',
+    amount: 300000,
+    description: 'Penjualan 10 porsi Ayam Bakar',
+  },
+  {
+    id: 'txn_008',
+    date: new Date('2024-05-01').toISOString(),
+    type: 'expense',
+    category: 'Gaji',
+    amount: 1200000,
+    description: 'Gaji karyawan',
+  },
+];
